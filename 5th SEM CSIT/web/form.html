@@ -1,0 +1,270 @@
+
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                
+            
+
+                <title>Student Form</title>
+                
+
+                <style>
+                    .formcontainer {
+                        width: 700px;
+                        margin: 30px auto;
+                        padding: 25px;
+                        border: 1px solid black;
+                    }
+                    .buttons {
+                text-align: center;
+                margin-top: 20px;
+                border: 1px solid black;
+                padding: 10px;
+            }   
+
+                    h2 {
+                        text-align: center;
+                    }
+
+                    .formgrid {
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 15px 20px;
+                    }
+                    .avatar{
+                        display: grid;
+                        text-align: right;
+                    }
+
+                    .formgroup {
+                        display: flex;
+                        flex-direction: column;
+                    }
+
+                    input, select {
+                        padding: 7px;
+                        margin-top: 5px;
+                    }
+
+                    .gender {
+                        display: flex;
+                        gap: 10px;
+                        align-items: center;
+                    }
+
+                    .fullwidth {
+                        grid-column: 1 / 3;
+                    }
+                    td input {
+        width: 95%;
+        height: 20px;
+    }
+
+                    table {
+                        width: 100%;
+                        border-collapse: collapse;
+                    }
+
+                    td, th {
+                        padding: 5px;
+                    }
+
+                    .buttons {
+                        text-align: right;
+                        margin-top: 20px;
+                    }
+
+                    .buttons .submit{
+                        background-color: green;
+                    }
+
+                    
+                    .buttons .reset{
+                        background-color: red;
+                    }
+
+                    
+                    
+                        .header {
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            align-items: center;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            row-gap: 5px;
+            
+        }
+        .header h2,
+.header h3, .header h4 {
+    margin: 0;
+    line-height: 1.2;
+}
+
+                    .header img:first-child{
+                        justify-self: left;
+                    }
+
+                    .header .registration {
+                        text-align: center;
+                    }
+
+                    .header img:last-child{
+                        justify-self: right;
+                    }
+
+                    .avatar:hover{
+                        transform: scale(1.2);
+                        cursor: pointer;
+
+                    }
+                </style>
+            </head>
+
+            <body>
+
+            <div class="formcontainer">
+
+
+
+                
+                    <div class="header">
+                            <img src="TUlogo.png" alt="TUlogo" height="80" width="80">
+                            <span class="registration">
+                            <h2>TRIBHUVAN UNIVERSITY</h2> 
+                            <h3>Faculty of Humanities & Social Sciences </h3>
+                            <h3>Offices of the Dean</h3>
+                            <h4><u>Examination Form for the Semester Examination of Bachelor Degree</u></h4>
+                                    </span>
+                            <img src="avatar.png" alt="avatar" class="avatar" height="80" width="80">
+                        </div>
+                        <hr><br>
+
+                <form>
+
+                    <div class="formgrid">
+
+
+                        <div class="formgroup">
+                            <label>Name:</label>
+                        </input type="text" name="username">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Semester:</label>
+                        </input type="text" name="semester">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Symbol No:</label>
+                        </input type="text" name="symbol">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Gender:</label><br>
+                            <div class="gender">
+                                </input type="radio" name="gender" value="Male"> Male
+                            </input type="radio" name="gender" value="Female"> Female
+                            </div>
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Reg No:</label>
+                            </input type="text" name="Reg No">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Phone No:</label>
+                            </input type="text" name="phone">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Year:</label>
+                            </input type="text" name="year">
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Elective Subjects:</label>
+                            <select name="subjects">
+                                <option>Multimedia</option>
+                                <option>Image Processing</option>
+                                <option>AI</option>
+                            </select>
+                        </div>
+
+                        <div class="formgroup">
+                            <label>Select Faculty:</label>
+                            <select name="faculty">
+                                <option>CSIT</option>
+                                <option>BCA</option>
+                                <option>BBM</option>
+                            </select>
+                        </div>
+
+                        <div class="fullwidth">
+                            <div class="fullwidth">
+        <table border="1">
+            <tr>
+                <th>SN</th>
+                <th>Course No</th>
+                <th>Subjects</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td></input type="text" name="course1"></td>
+                <td></input type="text" name="subject1"></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td></input type="text" name="course2"></td>
+                <td></input type="text" name="subject2"></td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td></input type="text" name="course3"></td>
+                <td></input type="text" name="subject3"></td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td></input type="text" name="course4"></td>
+                <td></input type="text" name="subject4"></td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td></input type="text" name="course5"></td>
+                <td></input type="text" name="subject5"></td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td></input type="text" name="course6"></td>
+                <td></input type="text" name="subject6"></td>
+            </tr>
+        </table>
+
+                        </div>
+
+                    </div>
+
+                    
+                    
+
+                </form>
+                
+
+            </div>
+            <div  class="buttons">
+                        </input class="submit" type="submit" value="Submit">
+                        </input class="reset"  type="reset" value="Reset">
+                    </div>
+
+            </body>
+            </html>
